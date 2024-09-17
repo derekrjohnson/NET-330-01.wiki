@@ -14,5 +14,5 @@ Navigate to your DHCP server --> Services --> DHCP
 ![image](https://github.com/user-attachments/assets/24a31426-b6eb-4db3-93e9-1cce9d6b9b16)
 
 ### Assigning IP Helper address
-east-core(config)# vlan <your vlan> <br>
-east-core(config-vlan)# ip helper-address <address of dhcp server> <br>
+east-core(config)# vlan "your vlan" <br>
+east-core(config-vlan)# ip helper-address "address of dhcp server" <br>
