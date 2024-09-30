@@ -8,5 +8,5 @@
 4. Define which port is the inside half of the connection and which is the outside half of the connection
 ![image](https://github.com/user-attachments/assets/a605dc8d-decc-477e-8d18-5c3e5f5b3d3c)
 5. Make the static rule
-![image](https://github.com/user-attachments/assets/1d778931-6aa4-402f-95c1-0599d75128ed)
+![image](https://github.com/user-attachments/assets/1d778931-6aa4-402f-95c1-0599d75128ed)<br>
 This says that the 50.0.0.1 address will translate to to 10.0.0.2 and vice versus when going from internal to external.
