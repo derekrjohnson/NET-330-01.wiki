@@ -11,4 +11,4 @@ Removing the ip configuration for VLAN 1 on the Data Center switch resolved the 
 `enable` <br>
 `conf t` <br>
 `interface vlan 1` <br>
-'no ip address' <br>
+`'no ip address'` <br>
