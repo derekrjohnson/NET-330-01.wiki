@@ -7,8 +7,8 @@ On the Data Center switch vlan1 had ip address information configured.
 When two switches have IP information it can cause a conflict leading failed packets.
 
 **Solution**
-Removing the ip configuration for VLAN 1 on the Data Center switch resolved the issues.
-`enable`
-`conf t`
-`interface vlan 1`
-'no ip address'
+Removing the ip configuration for VLAN 1 on the Data Center switch resolved the issues. <br>
+`enable` <br>
+`conf t` <br>
+`interface vlan 1` <br>
+'no ip address' <br>
