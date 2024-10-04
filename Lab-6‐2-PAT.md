@@ -31,3 +31,5 @@ interface serial 0/0/0
 ### assign pool and access rule
 ```ip nat inside source list 1 pool test overload```
 Overload states that the IP can be used by many (up to 64,000) clients.
+### show ip nat translations
+```show ip nat translations```
