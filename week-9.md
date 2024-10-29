@@ -1,7 +1,7 @@
 # OSPF 
 ### Usage
 
-Configure the networks for directly adjacent routers</br>
+<p>Configure the networks for directly adjacent routers</p>
 `network <network address> <available hosts in subnet> area <area code>`
 
 ```
